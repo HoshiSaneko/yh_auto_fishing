@@ -1,0 +1,21 @@
+[project]
+name = "yh_auto_fishing"
+version = "0.1.0"
+description = "Windows auto fishing assistant for YH."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "opencv-python",
+    "mss",
+    "pydirectinput",
+    "keyboard",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller",
+]
+
+[tool.setuptools]
+packages = ["yh_auto_fishing"]

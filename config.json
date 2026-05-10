@@ -1,0 +1,79 @@
+{
+  "window_title": "\u5f02\u73af",
+  "auto_start": true,
+  "prompt": {
+    "roi": {
+      "left": 0.76,
+      "top": 0.66,
+      "width": 0.20,
+      "height": 0.30,
+      "offset_x_px": 0,
+      "offset_y_px": 0
+    },
+    "banner_roi": {
+      "left": 0.26,
+      "top": 0.20,
+      "width": 0.48,
+      "height": 0.12,
+      "offset_x_px": 0,
+      "offset_y_px": 0
+    },
+    "template_path": "assets/f_prompt_template.png",
+    "threshold": 0.65,
+    "consecutive_hits": 2,
+    "blue_lower": [80, 90, 110],
+    "blue_upper": [125, 255, 255],
+    "min_blue_pixels": 1000,
+    "min_blue_pixels_with_banner": 350,
+    "dark_lower": [0, 0, 0],
+    "dark_upper": [180, 80, 90],
+    "min_dark_pixels": 18000,
+    "min_banner_width_ratio": 0.55,
+    "min_banner_height_px": 28
+  },
+  "bar": {
+    "roi": {
+      "left": 0.30,
+      "top": 0.04,
+      "width": 0.42,
+      "height": 0.12
+    },
+    "cyan_lower": [75, 80, 140],
+    "cyan_upper": [105, 255, 255],
+    "cursor_lower": [18, 90, 150],
+    "cursor_upper": [40, 255, 255],
+    "min_zone_area": 450,
+    "min_cursor_area": 25
+  },
+  "controls": {
+    "key_a": "a",
+    "key_d": "d",
+    "key_f": "f",
+    "focus_before_input": true,
+    "input_mode": "all",
+    "hook_tap_repeats": 3,
+    "hook_repeat_interval": 0.08,
+    "poll_interval": 0.03,
+    "deadzone": 12,
+    "tap_duration": 0.08,
+    "min_action_interval": 0.05,
+    "switch_cooldown": 0.10,
+    "hook_press_delay": 0.05,
+    "bar_lost_timeout": 1.0
+  },
+  "debug": {
+    "enabled": false,
+    "display_window": false,
+    "save_frames": false,
+    "save_interval": 0.5,
+    "detection_only": false,
+    "output_dir": "outputs/manual"
+  },
+  "hotkeys": {
+    "test_f": "f6",
+    "toggle": "f8",
+    "debug_toggle": "f9",
+    "recalibrate": "f10",
+    "exit": "esc"
+  }
+}
